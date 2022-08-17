@@ -7,8 +7,8 @@
 
 https://www.wikihow.com/Convert-a-Telegram-Group-to-a-Supergroup-on-PC-or-Mac
 
-![Supper group](https://github.com/south1907/addmember-telegram/tree/master/images/images/note_tele.png)
-![Upgraded Supper group](images/note_tele2.png)
+![Supper group](https://github.com/south1907/addmember-telegram/tree/master/images/note_tele.png)
+![Upgraded Supper group](https://github.com/south1907/addmember-telegram/tree/master/images/note_tele2.png)
 
 ## Guide line
 
@@ -43,8 +43,8 @@ Copy file config.json from config.example.json
 
 * Step 4: run `python add_st.py` to get data of group, data user and save file in folder `data`
 
-![Get data](images/step2.png)
-![Data after Get](images/data_step2.png)
+![Get data](https://github.com/south1907/addmember-telegram/tree/master/images/step2.png)
+![Data after Get](https://github.com/south1907/addmember-telegram/tree/master/images/data_step2.png)
 
 ```
 {
@@ -67,6 +67,6 @@ Logic:
 
 Note: If your account gets blocked, go to https://web.telegram.org/#/im?p=@SpamBot and chat /start to see the time the ban would be lifted
 
-![Get data](images/block.png)
+![Get data](https://github.com/south1907/addmember-telegram/tree/master/images/block.png)
 
 Done!
