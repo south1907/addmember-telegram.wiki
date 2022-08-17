@@ -7,11 +7,10 @@
 
 https://www.wikihow.com/Convert-a-Telegram-Group-to-a-Supergroup-on-PC-or-Mac
 
-![](https://github.com/south1907/addmember-telegram/tree/master/images/note_tele.png)
 ![Supper group](https://github.com/south1907/addmember-telegram/tree/master/images/note_tele.png)
 ![Upgraded Supper group](https://github.com/south1907/addmember-telegram/tree/master/images/note_tele2.png)
 
-## Guide line
+## Step by step
 
 * Step 1: Install package `telethon`
 ```
