@@ -39,7 +39,7 @@ Copy file config.json from config.example.json
 
 * Step 3: After setting up your `config.json` file, run `python init_session.py`, enter phone and the code you received
 
-![Init session](images/step1.png)
+![Init session](https://github.com/south1907/addmember-telegram/tree/master/images/step1.png)
 
 * Step 4: run `python add_st.py` to get data of group, data user and save file in folder `data`
 
