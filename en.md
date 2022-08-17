@@ -39,12 +39,12 @@ Copy file config.json from config.example.json
 
 * Step 3: After setting up your `config.json` file, run `python init_session.py`, enter phone and the code you received
 
-![Init session](https://github.com/south1907/addmember-telegram/tree/master/images/step1.png)
+![Init session](https://github.com/south1907/addmember-telegram/blob/master/images/step1.png)
 
 * Step 4: run `python add_st.py` to get data of group, data user and save file in folder `data`
 
-![Get data](https://github.com/south1907/addmember-telegram/tree/master/images/step2.png)
-![Data after Get](https://github.com/south1907/addmember-telegram/tree/master/images/data_step2.png)
+![Get data](https://github.com/south1907/addmember-telegram/blob/master/images/step2.png)
+![Data after Get](https://github.com/south1907/addmember-telegram/blob/master/images/data_step2.png)
 
 ```
 {
@@ -67,6 +67,6 @@ Logic:
 
 Note: If your account gets blocked, go to https://web.telegram.org/#/im?p=@SpamBot and chat /start to see the time the ban would be lifted
 
-![Get data](https://github.com/south1907/addmember-telegram/tree/master/images/block.png)
+![Get data](https://github.com/south1907/addmember-telegram/blob/master/images/block.png)
 
 Done!
